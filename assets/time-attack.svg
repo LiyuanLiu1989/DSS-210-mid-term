@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 170" role="img" aria-label="Time attack illustration">
+  <rect width="300" height="170" rx="18" fill="#fff6e8"/>
+  <circle cx="96" cy="84" r="58" fill="#ffffff" stroke="#f0c880" stroke-width="8"/>
+  <circle cx="96" cy="84" r="8" fill="#d9871a"/>
+  <line x1="96" y1="84" x2="96" y2="42" stroke="#d9871a" stroke-width="6" stroke-linecap="round"/>
+  <line x1="96" y1="84" x2="126" y2="104" stroke="#d9871a" stroke-width="6" stroke-linecap="round"/>
+  <rect x="168" y="34" width="110" height="108" rx="14" fill="#ffffff" stroke="#f2d5ac" stroke-width="3"/>
+  <text x="182" y="66" font-size="22" font-family="Trebuchet MS, sans-serif" font-weight="700" fill="#a96a1d">FAST</text>
+  <text x="182" y="98" font-size="30" font-family="Trebuchet MS, sans-serif" font-weight="700" fill="#e08a1f">x2</text>
+  <text x="182" y="126" font-size="20" font-family="Trebuchet MS, sans-serif" font-weight="700" fill="#b97829">bonus</text>
+</svg>

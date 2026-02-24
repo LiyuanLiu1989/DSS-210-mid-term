@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 250" role="img" aria-label="Right skew and left skew histogram examples">
+  <rect width="760" height="250" fill="#f8fcff"/>
+
+  <text x="40" y="30" font-size="20" font-family="Trebuchet MS, sans-serif" font-weight="700" fill="#224f72">Histogram Shapes</text>
+
+  <g transform="translate(40 50)">
+    <rect x="0" y="0" width="320" height="170" rx="12" fill="#ffffff" stroke="#bfd6e6"/>
+    <text x="20" y="28" font-size="16" font-family="Trebuchet MS, sans-serif" font-weight="700" fill="#2e5e84">Right-skewed</text>
+    <rect x="30" y="120" width="26" height="26" fill="#9fd5ff"/>
+    <rect x="62" y="98" width="26" height="48" fill="#9fd5ff"/>
+    <rect x="94" y="78" width="26" height="68" fill="#9fd5ff"/>
+    <rect x="126" y="62" width="26" height="84" fill="#9fd5ff"/>
+    <rect x="158" y="52" width="26" height="94" fill="#9fd5ff"/>
+    <rect x="190" y="84" width="26" height="62" fill="#9fd5ff"/>
+    <rect x="222" y="112" width="26" height="34" fill="#9fd5ff"/>
+    <rect x="254" y="126" width="26" height="20" fill="#9fd5ff"/>
+    <line x1="24" y1="146" x2="292" y2="146" stroke="#60809a"/>
+  </g>
+
+  <g transform="translate(400 50)">
+    <rect x="0" y="0" width="320" height="170" rx="12" fill="#ffffff" stroke="#bfd6e6"/>
+    <text x="20" y="28" font-size="16" font-family="Trebuchet MS, sans-serif" font-weight="700" fill="#2e5e84">Left-skewed</text>
+    <rect x="30" y="126" width="26" height="20" fill="#ffd7a3"/>
+    <rect x="62" y="112" width="26" height="34" fill="#ffd7a3"/>
+    <rect x="94" y="84" width="26" height="62" fill="#ffd7a3"/>
+    <rect x="126" y="52" width="26" height="94" fill="#ffd7a3"/>
+    <rect x="158" y="62" width="26" height="84" fill="#ffd7a3"/>
+    <rect x="190" y="78" width="26" height="68" fill="#ffd7a3"/>
+    <rect x="222" y="98" width="26" height="48" fill="#ffd7a3"/>
+    <rect x="254" y="120" width="26" height="26" fill="#ffd7a3"/>
+    <line x1="24" y1="146" x2="292" y2="146" stroke="#60809a"/>
+  </g>
+</svg>

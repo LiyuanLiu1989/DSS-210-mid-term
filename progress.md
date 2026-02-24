@@ -1,0 +1,49 @@
+Original prompt: can you design the quiz questions as small games. more fun. And can you also make the wbsite nicer?
+
+- Initialized game redesign pass on top of existing quiz architecture.
+- Plan: add game modes, dynamic HUD (timer/lives/coins), and improved visual theme.
+- Reworked UI to game-oriented layout with mode cards and HUD.
+- Implemented three game modes: Mixed Quest, Time Attack, Case Sprint.
+- Added timer/lives/bonus multiplier systems and skip mechanics for Time Attack.
+- Added state hooks window.render_game_to_text and window.advanceTime(ms).
+- Added guard to prevent mode switching while an active game is running.
+- Added localStorage write safety around best-mode persistence.
+- Test attempt: Playwright client run blocked because node/npx are not installed in this environment.
+- TODO: install Node.js + npx, then run $WEB_GAME_CLIENT for screenshot/state validation.
+- Tweaked completion accounting and control states for cleaner end-of-round behavior.
+- Cleaned temporary extraction artifacts from project folder.
+- Added local SVG illustrations for hero + each game mode.
+- Expanded question bank substantially with additional practice-style MCQ and short answers.
+- Increased per-mode question counts: Mixed Quest 36, Time Attack 24, Case Sprint 16.
+- Added robust outcome-set checker for sample-space short-answer input.
+- Re-ran Playwright test attempt after updates; still blocked due missing node runtime in environment.
+- Added per-question figure support via question.figureHtml and render hook in quiz renderer.
+- Added visual context assets: boxplot, histogram-skew, scatter-correlation.
+- Added reusable HTML table figures for inspection, grocery frequency, and grade relative-frequency questions.
+- Linked figure/table context to graph/table-dependent questions so students do not answer from text only.
+- Replaced custom figure assets with crops taken directly from the original practice PDF content.
+- Fixed swapped page-crop mapping that caused wrong visuals (histogram questions showing tables and table questions showing clipped text).
+- Added targeted original-PDF figure crops (boxplot, histogram, scatterplots, grade table, grocery table, contingency table) and wired all related questions to those exact images.
+- Rechecked test prerequisites per web-game workflow: `npx` is still missing in this environment, so Playwright validation remains blocked.
+- Re-cut all question figures from the 1224x1584 original PDF render pages (higher resolution) to reduce blur.
+- Tightened crops so each figure matches its question context more closely (boxplot/histogram/scatter/grade/grocery/inspection).
+- Updated figure CSS to stop stretching images to full container width; figures are now centered and type-specific max-width constrained.
+- Added 28 new business-application review questions (18 MCQ + 10 short-answer) beyond the original practice set topics.
+- New contexts include marketing funnel, supplier quality, operations, retail revenue, finance/risk, loyalty tiers, and pipeline stages.
+- Quiz bank now contains 93 total questions (65 MCQ, 28 short-answer) for broader randomization across game modes.
+- Expanded the bank again using generated business-application templates (variable types, conditional/total probability, z-score, empirical-rule intervals, Chebyshev, and frequency conversions).
+- Added 50 additional questions programmatically; estimated runtime bank size is now 143 (87 MCQ, 56 short-answer).
+- Implemented per-mode recent-question memory so each new round randomly samples and avoids immediate repeats from the previous round in that same mode.
+- Updated mode card placeholder text to show random draw behavior and bank size for each game mode.
+- Increased per-round question counts to leverage the larger bank: Mixed Quest 40, Time Attack 28, Case Sprint 20.
+- Applied a probability-pruning step on the quiz bank: non-ball probability questions are removed; ball/bin draw probability questions are kept.
+- This includes pruning non-ball probability items from both manually-authored and generated business question sets.
+- Expanded Concept Flashcards with more specific teaching content: formulas, interpretation rules, common mistakes, and business-oriented examples.
+- Increased flashcard depth and breadth (boxplot workflow, outlier fences, skew vs mean/median, empirical tail percentages, Chebyshev workflow, class midpoint, and ball-draw setup strategy).
+- Applied a full "cute and colorful" visual refresh in CSS: brighter pastel palette, rounded cards/buttons, gradient accents, playful mode-card color themes, and rainbow progress styling.
+- Updated mode metadata labels in the HTML to match current round sizes (40/28/20).
+- Implemented render-time professional math symbol formatting across flashcards/questions/options/prompts/feedback (`μ`, `σ`, `±`, `²`, `∪`, `∩`, and `×` where appropriate).
+- Added text-normalization support so student inputs with symbols (like `μ`) are still accepted in text-based answer checking.
+- Added a new bottom section: "Funny Grade Boost Corner" with playful study tips.
+- Implemented random funny tip rotation with a button so students can generate a new tip each click.
+- Added dedicated styling for the fun tip card and chip badges to match the cute/colorful theme.

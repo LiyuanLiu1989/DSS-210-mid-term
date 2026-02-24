@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DSS 210 Midterm Mission Hub</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="ambient ambient-a" aria-hidden="true"></div>
+  <div class="ambient ambient-b" aria-hidden="true"></div>
+  <div class="ambient ambient-c" aria-hidden="true"></div>
+
+  <main class="layout">
+    <header class="hero panel">
+      <p class="pill">DSS 210 - Spring 2026 Midterm Review Arcade</p>
+      <h1>Midterm Mission Hub</h1>
+      <p class="hero-copy">
+        Learn with flashcards, then play quiz games with timers, streak bonuses, and business case challenges.
+      </p>
+      <img class="hero-image" src="assets/hero-arcade.svg" alt="Colorful classroom arcade illustration with charts and quiz icons" />
+      <div class="kpis">
+        <article class="kpi">
+          <p class="kpi-label">Total Points</p>
+          <p class="kpi-value" id="quiz-score">0</p>
+        </article>
+        <article class="kpi">
+          <p class="kpi-label">Correct Streak</p>
+          <p class="kpi-value" id="streak">0</p>
+        </article>
+        <article class="kpi">
+          <p class="kpi-label">Best Mode</p>
+          <p class="kpi-value" id="best-mode">-</p>
+        </article>
+      </div>
+    </header>
+
+    <section class="panel">
+      <div class="section-head">
+        <h2>Concept Flashcards</h2>
+        <p>Warm up first. Reveal the insight and rotate through key exam concepts.</p>
+      </div>
+      <article class="flashcard" id="flashcard">
+        <h3 id="card-title"></h3>
+        <p id="card-front" class="card-front"></p>
+        <p id="card-back" class="card-back hidden"></p>
+      </article>
+      <div class="controls">
+        <button type="button" id="prev-card">Previous</button>
+        <button type="button" id="reveal-card" class="primary">Reveal Insight</button>
+        <button type="button" id="next-card">Next</button>
+        <p class="inline-stat">Card <span id="card-progress">1 / 14</span></p>
+      </div>
+    </section>
+
+    <section class="panel">
+      <div class="section-head">
+        <h2>Practice Arcade</h2>
+        <p>Pick a game mode and battle through exam-style questions.</p>
+      </div>
+
+      <div class="mode-grid" id="mode-grid">
+        <button class="mode-card active" type="button" data-mode="mixed_quest">
+          <img class="mode-illustration" src="assets/mixed-quest.svg" alt="Mixed Quest game mode illustration" />
+          <h3>Mixed Quest</h3>
+          <p>Balanced mode with MCQ + short answers.</p>
+          <p class="mode-meta">40 questions | 3 lives | timer</p>
+        </button>
+        <button class="mode-card" type="button" data-mode="time_attack">
+          <img class="mode-illustration" src="assets/time-attack.svg" alt="Time Attack game mode illustration" />
+          <h3>Time Attack</h3>
+          <p>Fast MCQ rounds, race the clock for bonus points.</p>
+          <p class="mode-meta">28 questions | speed bonus | skip enabled</p>
+        </button>
+        <button class="mode-card" type="button" data-mode="case_sprint">
+          <img class="mode-illustration" src="assets/case-sprint.svg" alt="Case Sprint game mode illustration" />
+          <h3>Case Sprint</h3>
+          <p>Business short-answer cases for z-score, empirical rule, and Chebyshev.</p>
+          <p class="mode-meta">20 questions | 3 lives | no skipping</p>
+        </button>
+      </div>
+
+      <div class="game-hud">
+        <article class="hud-chip">
+          <p>Mode</p>
+          <p id="mode-name">Mixed Quest</p>
+        </article>
+        <article class="hud-chip">
+          <p>Timer</p>
+          <p id="hud-timer">03:30</p>
+        </article>
+        <article class="hud-chip">
+          <p>Lives</p>
+          <p id="hud-lives">3</p>
+        </article>
+        <article class="hud-chip">
+          <p>Bonus</p>
+          <p id="hud-bonus">x1</p>
+        </article>
+      </div>
+
+      <div class="quiz-status">
+        <p id="quiz-progress">Question 0 / 0</p>
+        <div class="track" aria-hidden="true">
+          <div class="fill" id="progress-fill"></div>
+        </div>
+      </div>
+
+      <article class="quiz-box" id="quiz-card">
+        <p class="placeholder">Select a mode, then press <strong>Start Game</strong>.</p>
+      </article>
+
+      <div class="controls">
+        <button type="button" id="start-quiz" class="primary">Start Game</button>
+        <button type="button" id="next-question" disabled>Next Question</button>
+        <button type="button" id="skip-question" disabled>Skip (-10)</button>
+      </div>
+    </section>
+
+    <section class="panel">
+      <div class="section-head">
+        <h2>Win Strategy</h2>
+      </div>
+      <ul class="prep-list">
+        <li>Build streaks for bonus multiplier and higher points.</li>
+        <li>In Time Attack, answer quickly and skip only when needed.</li>
+        <li>In Case Sprint, type clean numeric answers to avoid small formatting mistakes.</li>
+        <li>Always confirm denominator first in contingency-table probability questions.</li>
+      </ul>
+    </section>
+
+    <section class="panel fun-zone">
+      <div class="section-head">
+        <h2>Funny Grade Boost Corner</h2>
+        <p>Tiny habits, bigger grades, fewer panic moments.</p>
+      </div>
+      <p class="fun-tip" id="fun-tip">Tip loading...</p>
+      <div class="controls">
+        <button type="button" id="new-fun-tip" class="primary">Give Me Another Funny Tip</button>
+      </div>
+      <div class="fun-chips" aria-hidden="true">
+        <span class="fun-chip">Brain Fuel: water + snacks + formulas</span>
+        <span class="fun-chip">No calculator? No drama.</span>
+        <span class="fun-chip">Show setup, then compute.</span>
+        <span class="fun-chip">Sleep is a grade booster.</span>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

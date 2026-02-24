@@ -1,0 +1,751 @@
+===== Slide 1 =====
+DSS
+ 
+210
+ 
+Business
+ 
+Statistics
+Liyuan
+ 
+Liu,
+ 
+Ph.D.
+Department
+ 
+of
+ 
+Decision
+ 
+&amp;
+ 
+System
+ 
+Sciences
+Haub
+ 
+School
+ 
+of
+ 
+Business
+
+===== Slide 2 =====
+Mid-term Exam Review Question
+
+===== Slide 3 =====
+3
+Types
+ 
+of
+ 
+Variables
+
+===== Slide 4 =====
+For each variable below, indicate whether it is quantitative or 
+qualitative
+. If quantitative, include whether it is discrete or continuous. If
+ 
+qualitative
+, indicate whether it is nominal or ordinal. 
+a.
+ 
+t-shirt size (S, M, L, SL) 
+Qualitativ
+e,
+ 
+ordinal
+b.
+ 
+distance from home to school 
+Quantitative,
+ 
+continuous
+c.
+ 
+number of votes per candidate 
+Quantitative,
+ 
+discrete
+d.
+ 
+movie ratings (G, PG, etc.) 
+Qualitativ
+e,
+ 
+ordinal
+e.
+ 
+Car
+ 
+type
+ 
+(
+suv
+,
+ 
+sedan,
+ 
+etc
+)
+Qualitative,
+ 
+nominal
+Q1
+
+===== Slide 5 =====
+Boxplot
+
+===== Slide 6 =====
+Q
+ 
+2
+The boxplots show the age of people involved in accidents according to their role in the accident.  
+Which role involved the youngest person?
+Passenger
+b. Which role has the highest median age?
+Pedestrian
+c. Which role involved the smallest IQR of age?  
+Passenger
+
+===== Slide 7 =====
+Sample Space
+A 
+sample space
+ contains 
+all the possible outcomes 
+of a probability experiment.
+An 
+event
+ is an outcome or a collection of outcomes from a sample space.
+Event
+
+===== Slide 8 =====
+Prob you need to calculate
+Formula you need to use
+P(A
+B), Prob A
+ or B, at least one of..
+P(A
+B)=P(A)+P(B)-P(A
+B)
+P(A
+B), Prob A and B
+P
+=P(A|B)P(B)
+P
+=P(B|A)P(A)
+Prob neither… nor..
+P(A
+B)
+c
+=1-
+P(A
+B)
+Conditional Prob
+P(A|B)=
+P(B|A)=
+If you want to check two events are mutually exclusive
+P(A
+B)=0
+If you want to check two events are independent
+P(A
+B)=P(A)P(B) or 
+P(A|B)=P(A) or P (B|A)=P(B)
+Prob you need to calculate
+Formula you need to use
+Prob neither… nor..
+Conditional Prob
+If you want to check two events are mutually exclusive
+If you want to check two events are independent
+Cheat-Sheet for Probability Rules
+
+===== Slide 9 =====
+Q3
+A sports store has a covered bin with two different colored golf balls. There are 10 white, 7 yellow in the bin. If you pull one ball out of the bin, note its color, put it back in the bin, and then pull another ball from the bin and note its color.
+Give the sample space for possible outcomes when selecting two balls from the bin.
+{WW, WY, YY, YW}
+b
+.     What is the probability both balls are yellow, P(
+yy
+)?
+P(YY)=7/17
+*
+7/17=0.1696
+
+===== Slide 10 =====
+Q4
+A sports store has a covered bin with different colored golf balls. If customers correctly guess the color of the ball before they pull it out, they win the ball. There are 10 white, 7 yellow, and 3 pink golf balls in the bin.
+Find P(W 
+Y)
+P (W
+ 
+Y)=P(W)+P(Y)=10/20+7/20=0.85
+b. Find P(P
+c
+).
+P(P
+c
+)=1-P(P)=1-3/20=0.85
+c. Suppose you select two balls from the bin, one at a time, 
+without replacement
+. What is the probability they are both white? 
+P(WW)=10/20
+*
+9/19=0.24
+ 
+
+===== Slide 11 =====
+Shapes of Histogram
+Symmetric
+: A histogram is symmetric if 
+its right half is a mirror image of its left half.
+ Very few histograms are perfectly symmetric, but many are approximately symmetric.
+Positively skewed
+: A histogram with 
+a long right-hand tail 
+is said to be skewed to the right.
+Negatively skewed
+: A histogram with 
+a long left-hand tail
+ is said to be skewed to the left.
+
+===== Slide 12 =====
+Q5
+Describe the shape of histogram. 
+Symmetric
+Positively
+ 
+skewed
+
+===== Slide 13 =====
+Z-score
+Let x be a value from a population with mean 
+ and standard deviation 
+. The z-score for x is:
+ 
+
+===== Slide 14 =====
+Q6
+A National Center for Health Statistics study states that the mean height for adult men in the United States is 
+ inches, with a standard deviation of 
+ inches. The mean height for adult women is 
+ inches, with a standard deviation of 
+ inches. Who is taller relative to their gender, a man 73 inches tall, or a woman 68 inches tall? (Use z-score to compute)
+Solution:
+Z-score for man’s height=
+ 
+=
+ 
+=1.16
+Z-score for woman’s height=
+ 
+=
+ 
+=1.5
+The woman is taller, relative to the population of women, than the man is, relative to the population of men.
+ 
+
+===== Slide 15 =====
+Interpreting Correlation Coefficient
+If r is 
+positive
+, the two variables have a 
+positive linear association
+.
+If r is 
+negative
+, the two variables have a 
+negative linear association
+.
+If r is 
+close to 0
+, the linear 
+association is weak
+.
+The 
+closer
+ 
+r is to 1
+, the 
+more strongly positive
+ 
+the linear association is.
+The 
+closer r is to -1
+, the 
+more strongly negative
+ 
+the linear association is.
+If 
+r=1
+, then the points lie 
+exactly on a straight line with positive slope
+. In other words, the variables have a perfect positive linear association.
+If 
+r=-1
+, then the points lie 
+exactly on a straight line with negative slope
+; In other words, the variables have a perfect negative linear association.
+
+===== Slide 16 =====
+16
+Q
+7
+Several scatterplots are given with calculated correlations.  Match the plot to the most reasonable correlation coefficient.
+c
+:0.004
+a
+:
+ 
+-0.944
+d
+:
+ 
+0.753
+b
+:
+ 
+-0.435
+
+===== Slide 17 =====
+17
+The Empirical Rule
+ (also known as the 68-95-99.7 rule) 
+When a population has a histogram that is approximately bell-shaped (unimodal and symmetric), then
+Approximately 68%
+ 
+of the data will be within 
+one standard deviation of the mean
+. In other words, 
+approximately 68% 
+of the data will be 
+between 
+ and 
+.
+Approximately 95% 
+of the data will be 
+within two standard deviations of the mean
+. In other words, 
+approximately 95% 
+of the data will be 
+between 
+ and 
+.
+All, or almost all (
+99.7%
+) of the data will be 
+within three standard deviations of the mean
+. In other words, all, or almost all,, of the data will be 
+between 
+ and 
+.
+ 
+Important note
+:
+ The empirical rule can only be used when the distribution is 
+bell-shaped
+.
+
+===== Slide 18 =====
+When we 
+don’t know the distribution of a dataset 
+or the distribution of the dataset is 
+not bell-shaped
+. Chebyshev’s 
+theorem
+ can be used:
+For
+ 
+any
+ 
+variable,
+ 
+the
+ 
+proportion
+ 
+of
+ 
+observations
+ 
+that
+ 
+lie
+ 
+within
+ 
+k
+ 
+standard
+ 
+deviations
+ 
+from
+ 
+the
+ 
+mean
+ 
+is
+ 
+at
+ 
+least
+ 
+1-1/k
+2,
+ 
+where
+ 
+k
+ 
+is
+ 
+any
+ 
+number
+ 
+greater
+ 
+than
+ 
+1.
+Note:
+ 
+How
+ 
+to
+ 
+determine
+ 
+k?
+ 
+Use
+ 
+the
+ 
+|x(value
+ 
+give)-mean|/standard
+ 
+deviation
+Chebyshev’s 
+Theorem
+
+===== Slide 19 =====
+19
+Q8
+Given a unimodal and symmetric distribution with a mean of 120 and a standard deviation of 10. 
+a.
+ 
+Based on the Empirical Rule, what are the cutoff values for the middle 95%? 
+b.
+ 
+Based on the Empirical Rule, what percent of the values are between 90 and 150?
+c
+. Based on the Empirical Rule, what percentage of the values are greater than 130?
+d. Suppose the distribution is not bell-shaped. Using Chebyshev’s theorem, at least what percentage of the values are between 100 and 140.
+
+===== Slide 20 =====
+20
+Q8
+Given a unimodal and symmetric distribution with a mean of 120 and a standard deviation of 10. 
+a.
+ 
+Based on the Empirical Rule, what are the cutoff values for the middle 95%? 
+Cutoff values for the middle 95%:
+=120-2*10=100
+=140
+b.
+ 
+Based on the Empirical Rule, what percent of the values are between 90 and 150?
+(90-120)/10= -3
+(150-120)/10=3
+99.7%
+c. 
+Based on the Empirical Rule, what percentage of the values are greater than 130?
+(130-120)/10=1
+16%
+d. Suppose the distribution is not bell-shaped. Using Chebyshev’s theorem, at least what percentage of the values are between 100 and 140.
+|100-120|/10=2
+|140-120|/10=2
+1-1/2
+2
+=75%
+ 
+
+===== Slide 21 =====
+Q
+9
+Please use the relative frequency distribution table below to finish the frequency
+distribution table. There are 100 observations in the dataset.
+Grades
+Relative Frequency
+A
+0.40
+B
+0.40
+C
+0.10
+D
+0.05
+F
+0.05
+Grades
+Frequency
+A
+0.40
+*
+100=40
+B
+0.40
+*
+100=40
+C
+0.10
+*
+100=10
+D
+0.05
+*
+100=5
+F
+0.05
+*
+100=5
+
+===== Slide 22 =====
+Q
+10
+A small-scale research study was conducted to understand the monthly
+ 
+expenditure on
+ 
+groceries by families in a certain neighborhood. The following data represents the monthly
+ 
+expenditure (in USD) of 18 families:
+Class Intervals
+Frequency
+230–239
+1
+240–249
+3
+250–259
+1
+260–269
+1
+270–279
+2
+280–289
+1
+290–299
+3
+300–309
+2
+310–319
+3
+320–329
+1
+
+===== Slide 23 =====
+a. How many families spent between
+ 
+$270 and $289 on groceries?
+3
+b
+.
+ 
+Determine the class midpoint for the class interval with the highest frequency.
+240–249 → (240 + 249) / 2 = 
+244.5
+290–299 → (290 + 299) / 2 = 
+294.5
+310–319 → (310 + 319) / 2 = 
+314.5
+c.
+ 
+Please construct the relative frequency distribution table, cumulative frequency distribution
+ 
+table, and cumulative relative frequency distribution table.
+Q
+10
+
+===== Slide 24 =====
+Q
+10
+relative frequency distribution table
+Class Intervals
+Frequency
+Relative Frequency
+230–239
+1
+1/18=
+0.056
+240–249
+3
+3/18=
+0.167
+250–259
+1
+1/18=
+0.056
+260–269
+1
+1/18=
+0.056
+270–279
+2
+2/18=
+0.111
+280–289
+1
+1/18=
+0.056
+290–299
+3
+3/18=
+0.167
+300–309
+2
+2/18=
+0.111
+310–319
+3
+3/18=
+0.167
+320–329
+1
+1/18=
+0.056
+
+===== Slide 25 =====
+cumulative frequency distribution
+ 
+table
+Class Intervals
+Frequency
+Cumulative Frequency (Calculation)
+230–239
+1
+1
+240–249
+3
+1 + 3 = 4
+250–259
+1
+4 + 1 = 5
+260–269
+1
+5 + 1 = 6
+270–279
+2
+6 + 2 = 8
+280–289
+1
+8 + 1 = 9
+290–299
+3
+9 + 3 = 12
+300–309
+2
+12 + 2 = 14
+310–319
+3
+14 + 3 = 17
+320–329
+1
+17 + 1 = 18
+Q
+10
+
+===== Slide 26 =====
+Class Intervals
+Frequency
+Relative Frequency
+Cumulative Relative Frequency (Calculation)
+230–239
+1
+1/18 = 0.056
+0.056
+240–249
+3
+3/18 = 0.167
+0.056 + 0.167 = 0.223
+250–259
+1
+1/18 = 0.056
+0.223 + 0.056 = 0.279
+260–269
+1
+1/18 = 0.056
+0.279 + 0.056 = 0.335
+270–279
+2
+2/18 = 0.111
+0.335 + 0.111 = 0.446
+280–289
+1
+1/18 = 0.056
+0.446 + 0.056 = 0.502
+290–299
+3
+3/18 = 0.167
+0.502 + 0.167 = 0.669
+300–309
+2
+2/18 = 0.111
+0.669 + 0.111 = 0.780
+310–319
+3
+3/18 = 0.167
+0.780 + 0.167 = 0.947
+320–329
+1
+1/18 = 0.056
+0.947 + 0.056 = 1.003 ≈ 
+1.000
+*
+cumulative relative
+ 
+frequency distribution
+ 
+table
+Q
+10
+
+===== Slide 27 =====
+Q1
+1
+The following contingency table shows inspection records for 630 units of a particular
+product. The records have been cross-classified by the inspector’s decision (Pass and Fail)
+ 
+and the inspector’s experience (Low, Medium, and High).
+How many of the units failed inspection?
+16+46+26=88
+b. How many of the units were inspected by inspectors with high experience?
+103+26=129
+c. What proportion of the units were inspected by inspectors with low experience?
+(152+16)/630=0.27
+d. What proportion of the units were inspected by inspectors with medium experience and
+ 
+failed inspection?
+46/630=0.07
+Decision
+Experience
+Low
+Medium
+High
+Pass
+152
+287
+103
+Fail
+16
+46
+26
+
+===== Slide 28 =====
+Thanks
+Q&amp;A
+
